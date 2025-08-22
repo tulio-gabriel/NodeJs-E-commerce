@@ -1,0 +1,9 @@
+.admin{
+	display: flex;
+
+}
+@media(maax-width:800px){
+	.admin{
+		flex-direction: column;
+	}
+}
